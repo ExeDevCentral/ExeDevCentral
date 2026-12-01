@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" fill="none">
+  <rect x="0.5" y="0.5" width="899" height="235" rx="14" fill="#0B0F19" stroke="#1E293B"/>
+
+  <!-- Card 1: Product & Frontend -->
+  <rect x="20" y="20" width="204" height="196" rx="10" fill="#111827" stroke="#1F2937"/>
+  <rect x="20" y="20" width="204" height="3" rx="1.5" fill="#818CF8"/>
+  <text x="36" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">Product &amp; Frontend</text>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
+    <text x="36" y="76">· Next.js 16 (App Router)</text>
+    <text x="36" y="98">· React 19 / TypeScript</text>
+    <text x="36" y="120">· Tailwind CSS / Motion</text>
+    <text x="36" y="142">· TanStack Query &amp; Table</text>
+    <text x="36" y="164">· i18n · Three.js / WebGL</text>
+    <text x="36" y="186">· Playwright + axe-core</text>
+  </g>
+
+  <!-- Card 2: Backend, Data & AppSec -->
+  <rect x="238" y="20" width="204" height="196" rx="10" fill="#111827" stroke="#1F2937"/>
+  <rect x="238" y="20" width="204" height="3" rx="1.5" fill="#34D399"/>
+  <text x="254" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">Backend &amp; AppSec</text>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
+    <text x="254" y="76">· PostgreSQL / Supabase</text>
+    <text x="254" y="98">· Multi-Tenant RLS / RPC</text>
+    <text x="254" y="120">· Auth SSR / PKCE / RBAC</text>
+    <text x="254" y="142">· Svix / PayPal Webhooks</text>
+    <text x="254" y="164">· Audit Logs / Rate Limit</text>
+    <text x="254" y="186">· BigInt Monetary Domain</text>
+  </g>
+
+  <!-- Card 3: AI-Native & Quality -->
+  <rect x="456" y="20" width="204" height="196" rx="10" fill="#111827" stroke="#1F2937"/>
+  <rect x="456" y="20" width="204" height="3" rx="1.5" fill="#38BDF8"/>
+  <text x="472" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">AI-Native &amp; Quality</text>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
+    <text x="472" y="76">· Vercel AI SDK (Stream)</text>
+    <text x="472" y="98">· Agent Guardrails &amp; CI</text>
+    <text x="472" y="120">· Automated Agent Evals</text>
+    <text x="472" y="142">· Python / C++ Pipelines</text>
+    <text x="472" y="164">· Vitest / TDD Invariants</text>
+    <text x="472" y="186">· Sentry &amp; PostHog</text>
+  </g>
+
+  <!-- Card 4: Linux & Systems -->
+  <rect x="674" y="20" width="206" height="196" rx="10" fill="#111827" stroke="#1F2937"/>
+  <rect x="674" y="20" width="206" height="3" rx="1.5" fill="#F59E0B"/>
+  <text x="690" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">Linux &amp; Systems</text>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
+    <text x="690" y="76">· EndeavourOS (Arch)</text>
+    <text x="690" y="98">· Kernel 7.x + scx_lavd</text>
+    <text x="690" y="120">· systemd-boot + dracut</text>
+    <text x="690" y="142">· AppArmor / firewalld</text>
+    <text x="690" y="164">· TCP BBR / DoT / PipeWire</text>
+    <text x="690" y="186">· Mesa RADV Bug Triage</text>
+  </g>
+</svg>

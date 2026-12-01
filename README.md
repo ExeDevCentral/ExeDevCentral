@@ -1,115 +1,73 @@
 <div align="center">
-  <img src="assets/typing-header.svg" alt="Exequiel Echevarria — Systems Architect & Cloud Engineer" />
+  <img src="assets/hero-banner.svg" width="100%" alt="Exequiel Echevarría — Product & Systems Engineer" />
 
   <br/><br/>
 
-  <a href="https://exepaginasweb.com" target="_blank">
-    <img src="https://img.shields.io/badge/Production_SaaS-ExePaginasWeb-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://cv-xi-swart.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Interactive_Curriculum-Verified_CV-10B981?style=for-the-badge&logo=react&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/exequiel-echevarria/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:Contacto@exepaginasweb.com">
-    <img src="https://img.shields.io/badge/Email-Executive_Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://exepaginasweb.com" target="_blank"><img src="https://img.shields.io/badge/Website-ExePaginasWeb-111827?style=flat-square&logo=vercel&logoColor=white&labelColor=0B0F19" alt="ExePaginasWeb" /></a>
+  <a href="https://www.linkedin.com/in/exequiel-echevarria/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Exequiel_Echevarr%C3%ADa-111827?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=0B0F19" alt="LinkedIn" /></a>
+  <a href="https://cv-xi-swart.vercel.app" target="_blank"><img src="https://img.shields.io/badge/CV-Interactive_Resume-111827?style=flat-square&logo=read-the-docs&logoColor=34D399&labelColor=0B0F19" alt="CV" /></a>
+  <a href="mailto:Contacto@exepaginasweb.com"><img src="https://img.shields.io/badge/Email-Contacto@exepaginasweb.com-111827?style=flat-square&logo=gmail&logoColor=F87171&labelColor=0B0F19" alt="Email" /></a>
 </div>
 
 ---
 
-### 🏛️ Executive Value Proposition & Solutions Architecture
+### Engineering Focus
 
-Full-Stack Solutions Engineer & Software Architect specializing in **fault-tolerant web architectures, high-throughput automation engines, and distributed systems**. I transform operational maturity and technical rigor into software that solves expensive business bottlenecks, cuts operational overhead, and delivers immediate ROI.
+I build production **B2B SaaS systems**, **AI-native workflows**, and **hardened Linux environments** with an emphasis on architectural boundaries, security by default, and deterministic verification.
 
-- 🏢 **Enterprise SaaS & Tailored Cloud Platforms:** End-to-end B2B infrastructure using **Next.js 16/React 19**, **TypeScript**, and **PostgreSQL** hardened with strict **Row Level Security (RLS)** and RBAC tenant isolation (e.g., [ExePaginasWeb](https://exepaginasweb.com), *SportManager PlayHub*, and *MultiTiendas*).
-- ⚡ **High-Throughput Automation & AI Pipelines:** Low-level and batch processing engines in **C++** and **Python** (*OwlEyeEngine*), cutting manual data review workloads from **~5 hours to unattended minutes** with applied AI models.
-- 📐 **Rigorous Formal Verification & CAS Engines:** Symbolic computation and axiomatic verification architectures (*Polymath Zero*) using **Astro 5**, **React 19**, strict TypeScript, and **KaTeX** math kernels.
-- 📉 **Traceability & Error Eradication:** Production tracking pipelines that eliminated critical inventory discrepancies and **reduced reconciliation errors by 35%**.
-- 🛡️ **Cyberdefense & Networking Observability:** Kernel-level systems monitoring, real-time audit journals, **Cisco-certified networking (CCNA Basics - Score 86/100, 2026)**, and heuristic threat detection.
-- 🚀 **Sovereign Architectural Ownership:** Pure proprietary codebases across **+30 auditable GitHub repositories**, granting zero vendor lock-in and deterministic execution.
+- **Multi-Tenant SaaS & Data Isolation:** End-to-end systems on **Next.js 16, React 19, TypeScript, and PostgreSQL (Supabase)** using Row Level Security (RLS), RPCs, triggers, sequential billing, and verified webhooks (PayPal / Svix).
+- **AI-Native Engineering & Guardrails:** Production LLM integrations (**Vercel AI SDK**) paired with physical architecture guardrails (`audit:imports`, secret scanning), automated agent evals, **Vitest**, and **Playwright + axe-core** E2E checks.
+- **Security by Default (AppSec):** Auth SSR/PKCE, strict CORS/XSS hardening, rate limiting, full administrative Audit Logs, and CCNA-level networking fundamentals.
+- **Linux Systems Engineering (Arch / EndeavourOS):** Daily-driver kernel/scheduler tuning (`sched_ext` `scx_lavd`), `systemd-boot` + `dracut` UKI setups, 8-layer desktop hardening (`AppArmor`, `firewalld`, DNS-over-TLS, `TCP BBR`), and upstream GPU/Mesa bug triage.
 
 ---
 
-<h2 align="center">🛠️ Technical Arsenal & Core Systems Taxonomy</h2>
+### Core Stack & Architecture
 
 <div align="center">
-  <img src="assets/tech-stack.svg" width="100%" alt="ExeDevCentral Technical Arsenal" />
+  <img src="assets/stack-architecture.svg" width="100%" alt="Core Stack & Systems Architecture" />
 </div>
 
 ---
 
-<h2 align="center">🚀 Flagship Architectural Works</h2>
+### Selected Production & Systems Work
 
-<div align="center">
-
-| System | Domain | Architectural Invariants & Technical Specifications |
+| Project | Domain | Key Technical Details |
 | :--- | :--- | :--- |
-| [**OwlEyeEngine**](https://github.com/ExeDevCentral/OwlEyeEngine) | High-Performance Engine | C++ & Python batch automation pipeline with AI classification, reducing ~5 hours of manual work to minutes |
-| [**Polymath-Zero**](https://github.com/ExeDevCentral/polymath-zero) | Formal Systems Workbench | Astro 5, React 19, KaTeX LaTeX rendering, simulated CAS REPL kernel (SymPy style), and reactive SVG vector plane |
-| [**portalNoticias**](https://github.com/ExeDevCentral/portalNoticias) | Real-Time News Engine | Next.js 15 SSR, embedded SQLite WAL persistence, Server-Sent Events (SSE) live telemetry, 45 automated tests |
-| [**Bilex**](https://github.com/ExeDevCentral/Bilex) | Bilingual Ingestion & OCR | WebAssembly Tesseract OCR pipeline, client n-gram Markov language identification, dual-stream AST scroll alignment |
-| [**RESTOai**](https://github.com/ExeDevCentral/RESTOai) | Gastronomic POS Kernel | Zero-float 64-bit integer monetary arithmetic, FEFO inventory decay, blind "Z" reconciliation, 67 Vitest invariants |
-| [**sportmanager-playhub**](https://github.com/ExeDevCentral/sportmanager-playhub) | Athletic Complex Engine | PostgreSQL `EXCLUDE USING gist` anti-double booking constraint, deterministic `mulberry32` dual-runtime simulation |
-| [**ExePaginasWeb**](https://github.com/ExeDevCentral/ExePaginasweb) | Enterprise Cloud Studio | Hexagonal domain architecture, streaming AI SDK adapters, Svix HMAC-SHA256 verification, 183 automated tests |
-| [**Chispa32**](https://github.com/ExeDevCentral/chispa32) | Industrial IoT Workbench | ESP32/ESP8266 embedded diagnostic workbench, Supabase RLS multi-tenant state machine, Telegram push webhooks |
+| [**ExePaginasWeb**](https://github.com/ExeDevCentral/ExePaginasweb) | B2B Multi-Tenant SaaS | Next.js 16, TypeScript, PostgreSQL RLS (20+ migrations), SLA contracts, sequential invoicing via PayPal/Svix webhooks, Vercel AI SDK, Vitest + Playwright + axe-core. |
+| [**linux-escritorio-bitacora**](https://github.com/ExeDevCentral/linux-escritorio-bitacora) | Linux Systems Engineering | Forensic engineering logbook on **EndeavourOS (Arch)**: Kernel 7.3 + LTS UKI (`dracut`), `scx_lavd`, 8-layer TITAN security hardening, `TCP BBR` + DoT, and upstream **Mesa RADV `#16959`** bug triage. |
+| [**OwlEyeEngine**](https://github.com/ExeDevCentral/OwlEyeEngine) | Security & Automation | Low-level system monitoring and batch processing pipeline in **Python / C++** with applied AI classification and network telemetry. |
+| [**RESTOai**](https://github.com/ExeDevCentral/RESTOai) | Multi-Tenant POS Kernel | Zero-float 64-bit integer monetary arithmetic, FEFO inventory tracking, KDS, blind "Z" reconciliation, and 67 Vitest domain invariants. |
+| [**sportmanager-playhub**](https://github.com/ExeDevCentral/sportmanager-playhub) | Scheduling & Booking | PostgreSQL `EXCLUDE USING gist` database-level anti-double-booking constraints and deterministic simulation. |
+| [**Polymath-Zero**](https://github.com/ExeDevCentral/polymath-zero) | Formal Math Workbench | Astro 5, React 19, strict TypeScript, KaTeX rendering, and symbolic CAS REPL kernel. |
+| [**Bilex**](https://github.com/ExeDevCentral/Bilex) | Local OCR & Ingestion | WebAssembly Tesseract OCR pipeline, client-side n-gram language detection, and dual-stream alignment. |
+| [**Chispa32**](https://github.com/ExeDevCentral/chispa32) | Embedded / IoT | ESP32/ESP8266 diagnostic workbench backed by Supabase RLS state machines and Telegram webhooks. |
 
+---
+
+### Linux Workstation & Kernel Lab
+
+Documented publicly in [**linux-escritorio-bitacora**](https://github.com/ExeDevCentral/linux-escritorio-bitacora):
+
+```text
+OS / Desktop   EndeavourOS (Arch Linux) · KDE Plasma 6 (Wayland) · Zsh
+Kernel / Boot  7.3.x + LTS dual UKI via systemd-boot + dracut (root=UUID guard)
+Scheduling     sched_ext (scx_lavd) + ananicy-cpp + /dev/ntsync + ZRAM
+Hardening      8-layer TITAN suite · AppArmor · firewalld DROP · DNS-over-TLS · TCP BBR
+Hardware/GPU   AMD Ryzen 5 8500G + Radeon 740M (Mesa RADV) · Upstream Mesa #16959 triage
+```
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="168" src="assets/github-stats.svg" alt="ExeDevCentral GitHub Stats" />
+  <img height="168" src="assets/top-langs.svg" alt="ExeDevCentral Top Languages" />
 </div>
 
 ---
 
-<h2 align="center">📊 Live GitHub Telemetry & Stats</h2>
-
 <div align="center">
-  <img height="180em" src="assets/github-stats.svg" alt="ExeDevCentral GitHub Stats" />
-  <img height="180em" src="https://streak-stats.demolab.com/?user=ExeDevCentral&theme=radical&border_radius=10" alt="ExeDevCentral Streak Stats" />
+  <sub>Founder of <a href="https://exepaginasweb.com">ExePaginasWeb</a> (2025) · Systems Analyst Student · Open to Remote Product / Software Engineering roles &amp; B2B SaaS architecture.</sub>
 </div>
-
-<br />
-
-<div align="center">
-  <img height="180em" src="assets/top-langs.svg" alt="ExeDevCentral Most Used Languages" />
-</div>
-
----
-
-<h2 align="center">🐍 Continuous Contribution Trajectory</h2>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ExeDevCentral/ExeDevCentral/gh-pages/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ExeDevCentral/ExeDevCentral/gh-pages/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake contribution animation" src="https://raw.githubusercontent.com/ExeDevCentral/ExeDevCentral/gh-pages/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
----
-
-<h2 align="center">📬 Executive Inquiries & Systems Collaboration</h2>
-
-<div align="center">
-  <a href="https://exepaginasweb.com">
-    <img src="https://img.shields.io/badge/Web-exepaginasweb.com-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="mailto:Contacto@exepaginasweb.com">
-    <img src="https://img.shields.io/badge/Enterprise_Email-Contacto%40exepaginasweb.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://wa.me/5493416874786">
-    <img src="https://img.shields.io/badge/Direct_Line-+54_9_341_6874786-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-  <a href="https://github.com/ExeDevCentral">
-    <img src="https://img.shields.io/badge/GitHub-@ExeDevCentral-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ExeDevCentral&label=Visitors&color=fe428e&style=for-the-badge" alt="Profile Visitors" />
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6&height=100&section=footer&animation=twinkle" />
-  <p align="center">
-    <sub>Engineered with mathematical precision and unwavering discipline by <strong>Exequiel Echevarría</strong>.</sub>
-  </p>
-</div>
-
-<!-- ExeDevCentral Audit & Quality Stamp: 2026-11-14 (Phase 10/10) -->
