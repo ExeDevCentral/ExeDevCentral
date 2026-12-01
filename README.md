@@ -39,7 +39,6 @@ I build production **B2B SaaS systems**, **AI-native workflows**, and **hardened
 | [**OwlEyeEngine**](https://github.com/ExeDevCentral/OwlEyeEngine) | Security & Automation | Low-level system monitoring and batch processing pipeline in **Python / C++** with applied AI classification and network telemetry. |
 | [**RESTOai**](https://github.com/ExeDevCentral/RESTOai) | Multi-Tenant POS Kernel | Zero-float 64-bit integer monetary arithmetic, FEFO inventory tracking, KDS, blind "Z" reconciliation, and 67 Vitest domain invariants. |
 | [**sportmanager-playhub**](https://github.com/ExeDevCentral/sportmanager-playhub) | Scheduling & Booking | PostgreSQL `EXCLUDE USING gist` database-level anti-double-booking constraints and deterministic simulation. |
-| [**Polymath-Zero**](https://github.com/ExeDevCentral/polymath-zero) | Formal Math Workbench | Astro 5, React 19, strict TypeScript, KaTeX rendering, and symbolic CAS REPL kernel. |
 | [**Bilex**](https://github.com/ExeDevCentral/Bilex) | Local OCR & Ingestion | WebAssembly Tesseract OCR pipeline, client-side n-gram language detection, and dual-stream alignment. |
 | [**Chispa32**](https://github.com/ExeDevCentral/chispa32) | Embedded / IoT | ESP32/ESP8266 diagnostic workbench backed by Supabase RLS state machines and Telegram webhooks. |
 
