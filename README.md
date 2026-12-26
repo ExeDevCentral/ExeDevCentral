@@ -82,4 +82,4 @@ Hardware/GPU   AMD Ryzen 5 8500G + Radeon 740M (Mesa RADV) · Upstream Mesa #169
   <sub>Based in Rosario, Argentina (<code>UTC-3</code> — full overlap with US East/Central, partial overlap with EU) · Founder of <a href="https://exepaginasweb.com">ExePaginasWeb</a> (2025) · Systems Analyst Student</sub>
 </div>
 
-<!-- Última revisión: 2026-12-25 09:06 ART -->
+<!-- Última revisión: 2026-12-26 08:04 ART -->
