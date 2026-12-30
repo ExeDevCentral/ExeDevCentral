@@ -1,62 +1,188 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="216" viewBox="0 0 900 216" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" fill="none" role="img" aria-label="Exequiel Echevarría — Product and Systems Engineer 2D Blueprint">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="216" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="55%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#0B1120"/>
+    <!-- Blueprint paper background -->
+    <linearGradient id="sheetBg" x1="0" y1="0" x2="900" y2="284" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060D1A"/>
+      <stop offset="50%" stop-color="#081326"/>
+      <stop offset="100%" stop-color="#060E1C"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(780 35) rotate(135) scale(280 180)">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    <radialGradient id="cadGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(710 132) rotate(160) scale(270 155)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 190) rotate(20) scale(260 120)">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    <!-- Minor 16px & Major 64px CAD grid -->
+    <pattern id="minorGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#10223A" stroke-width="0.6"/>
     </pattern>
+    <pattern id="majorGrid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#minorGrid)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#193354" stroke-width="0.9"/>
+    </pattern>
+    <!-- Arrowhead marker for dimension lines -->
+    <marker id="arrowCyan" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 4 L 0 7 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 7 4 L 0 6.5 z" fill="#475569"/>
+    </marker>
   </defs>
 
-  <rect x="0.5" y="0.5" width="899" height="215" rx="14" fill="url(#bg)" stroke="#1E293B"/>
-  <rect x="1" y="1" width="898" height="214" rx="13.5" fill="url(#grid)"/>
-  <rect x="1" y="1" width="898" height="214" rx="13.5" fill="url(#glow1)"/>
-  <rect x="1" y="1" width="898" height="214" rx="13.5" fill="url(#glow2)"/>
+  <!-- Base sheet + grid -->
+  <rect x="0.5" y="0.5" width="899" height="283" rx="6" fill="url(#sheetBg)" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="282" rx="5.5" fill="url(#majorGrid)"/>
+  <rect x="1" y="1" width="898" height="282" rx="5.5" fill="url(#cadGlow)"/>
 
-  <!-- Top status pill -->
-  <rect x="36" y="28" width="298" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/>
-  <circle cx="52" cy="40" r="4" fill="#10B981"/>
-  <text x="64" y="44" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.3">ROSARIO, AR · REMOTE · AVAILABLE</text>
+  <!-- Inner CAD drafting border -->
+  <rect x="14" y="14" width="872" height="256" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="18" y="18" width="864" height="248" fill="none" stroke="#132945" stroke-width="0.7"/>
 
-  <!-- Right subtle tag -->
-  <rect x="708" y="28" width="156" height="24" rx="12" fill="#0F172A" stroke="#1E293B"/>
-  <text x="786" y="44" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ARCH / ENDEAVOUROS</text>
+  <!-- Corner registration crosshairs -->
+  <g stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.75">
+    <path d="M 8 14 H 20 M 14 8 V 20"/>
+    <path d="M 880 14 H 892 M 886 8 V 20"/>
+    <path d="M 8 270 H 20 M 14 264 V 276"/>
+    <path d="M 880 270 H 892 M 886 264 V 276"/>
+  </g>
 
-  <!-- Name -->
-  <text x="36" y="96" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Exequiel Echevarría</text>
+  <!-- Top drafting ruler & zone markers -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#475569">
+    <text x="120" y="11" text-anchor="middle">ZONE A1</text>
+    <text x="340" y="11" text-anchor="middle">ZONE B1</text>
+    <text x="560" y="11" text-anchor="middle">ZONE C1</text>
+    <text x="780" y="11" text-anchor="middle">ZONE D1</text>
+    <line x1="230" y1="14" x2="230" y2="21" stroke="#1E3A5F"/>
+    <line x1="450" y1="14" x2="450" y2="21" stroke="#1E3A5F"/>
+    <line x1="670" y1="14" x2="670" y2="21" stroke="#1E3A5F"/>
+  </g>
 
-  <!-- Role subtitle -->
-  <text x="36" y="126" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Product &amp; Systems Engineer — Multi-Tenant B2B SaaS, AI-Native Workflows, AppSec &amp; Linux Engineering</text>
+  <!-- LEFT ZONE: Engineering Header & Real Capabilities -->
+  <g>
+    <!-- Blueprint drawing header tag -->
+    <rect x="36" y="34" width="234" height="22" fill="#0A192F" stroke="#1E3A5F" stroke-width="0.9"/>
+    <circle cx="49" cy="45" r="3.5" fill="#34D399"/>
+    <text x="60" y="48.5" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.6">SHEET 01 · ROSARIO, AR (UTC-3)</text>
 
-  <!-- Divider -->
-  <line x1="36" y1="148" x2="864" y2="148" stroke="#1E293B" stroke-width="1"/>
+    <!-- Primary Name -->
+    <text x="36" y="102" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="-0.7">Exequiel Echevarría</text>
 
-  <!-- 4 Clean Pillars -->
-  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
-    <rect x="36" y="164" width="194" height="30" rx="7" fill="#111827" stroke="#1F2937"/>
-    <circle cx="52" cy="179" r="3" fill="#818CF8"/>
-    <text x="63" y="183" fill="#E2E8F0">Next.js 16 · TS · React</text>
+    <!-- Role subtitle -->
+    <text x="36" y="128" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.4">PRODUCT &amp; SYSTEMS ENGINEER // @ExeDevCentral</text>
 
-    <rect x="242" y="164" width="198" height="30" rx="7" fill="#111827" stroke="#1F2937"/>
-    <circle cx="258" cy="179" r="3" fill="#34D399"/>
-    <text x="269" y="183" fill="#E2E8F0">PostgreSQL · RLS · Auth</text>
+    <!-- Grounded 1-line real focus -->
+    <text x="36" y="153" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Multi-tenant B2B SaaS · PostgreSQL RLS · AI workflows · Linux &amp; C networking</text>
 
-    <rect x="452" y="164" width="202" height="30" rx="7" fill="#111827" stroke="#1F2937"/>
-    <circle cx="468" cy="179" r="3" fill="#38BDF8"/>
-    <text x="479" y="183" fill="#E2E8F0">AI SDK · Evals · Guards</text>
+    <!-- Technical horizontal dimension line -->
+    <g stroke="#2B4C73" stroke-width="0.8">
+      <line x1="36" y1="176" x2="544" y2="176"/>
+      <line x1="36" y1="171" x2="36" y2="181"/>
+      <line x1="163" y1="172" x2="163" y2="180"/>
+      <line x1="290" y1="172" x2="290" y2="180"/>
+      <line x1="417" y1="172" x2="417" y2="180"/>
+      <line x1="544" y1="171" x2="544" y2="181"/>
+    </g>
 
-    <rect x="666" y="164" width="198" height="30" rx="7" fill="#111827" stroke="#1F2937"/>
-    <circle cx="682" cy="179" r="3" fill="#F59E0B"/>
-    <text x="693" y="183" fill="#E2E8F0">Linux · Kernel · AppSec</text>
+    <!-- 4 Real Engineering Modules (blueprint boxes) -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <!-- 01 -->
+      <rect x="36" y="188" width="121" height="58" fill="#091527" stroke="#1E3A5F" stroke-width="0.9"/>
+      <line x1="36" y1="188" x2="157" y2="188" stroke="#38BDF8" stroke-width="2"/>
+      <text x="44" y="204" fill="#38BDF8" font-size="8.5" letter-spacing="0.6">01 // WEB &amp; UI</text>
+      <text x="44" y="220" fill="#E2E8F0" font-size="10.5">Next.js 16</text>
+      <text x="44" y="235" fill="#94A3B8" font-size="9.5">React 19 · TS</text>
+
+      <!-- 02 -->
+      <rect x="163" y="188" width="121" height="58" fill="#091527" stroke="#1E3A5F" stroke-width="0.9"/>
+      <line x1="163" y1="188" x2="284" y2="188" stroke="#34D399" stroke-width="2"/>
+      <text x="171" y="204" fill="#34D399" font-size="8.5" letter-spacing="0.6">02 // DATA</text>
+      <text x="171" y="220" fill="#E2E8F0" font-size="10.5">PostgreSQL</text>
+      <text x="171" y="235" fill="#94A3B8" font-size="9.5">RLS · GiST · RPC</text>
+
+      <!-- 03 -->
+      <rect x="290" y="188" width="121" height="58" fill="#091527" stroke="#1E3A5F" stroke-width="0.9"/>
+      <line x1="290" y1="188" x2="411" y2="188" stroke="#818CF8" stroke-width="2"/>
+      <text x="298" y="204" fill="#818CF8" font-size="8.5" letter-spacing="0.6">03 // QUALITY</text>
+      <text x="298" y="220" fill="#E2E8F0" font-size="10.5">AI SDK · CI</text>
+      <text x="298" y="235" fill="#94A3B8" font-size="9.5">Vitest · a11y</text>
+
+      <!-- 04 -->
+      <rect x="417" y="188" width="127" height="58" fill="#091527" stroke="#1E3A5F" stroke-width="0.9"/>
+      <line x1="417" y1="188" x2="544" y2="188" stroke="#F59E0B" stroke-width="2"/>
+      <text x="425" y="204" fill="#F59E0B" font-size="8.5" letter-spacing="0.6">04 // SYSTEMS</text>
+      <text x="425" y="220" fill="#E2E8F0" font-size="10.5">Arch Linux</text>
+      <text x="425" y="235" fill="#94A3B8" font-size="9.5">Kernel · C · AppSec</text>
+    </g>
+  </g>
+
+  <!-- RIGHT ZONE: 2D Orthographic Elevation Cross-Section -->
+  <g>
+    <!-- Viewport frame -->
+    <rect x="572" y="34" width="292" height="152" fill="#071120" stroke="#1E3A5F" stroke-width="0.9" stroke-dasharray="4 3"/>
+    <text x="582" y="48" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.5">FIG 1.0 — 2D LAYER ELEVATION</text>
+
+    <!-- 3 Stacked 2D Isometric-Orthographic Planes -->
+    <!-- Layer 3 (Bottom: Kernel / Hardware) -->
+    <polygon points="718,144 824,162 718,180 612,162" fill="#0B192E" stroke="#F59E0B" stroke-width="1.1"/>
+    <polygon points="718,144 824,162 718,180 612,162" fill="#F59E0B" fill-opacity="0.06"/>
+    <!-- Vertical projection dashed lines -->
+    <line x1="612" y1="90" x2="612" y2="162" stroke="#1E3A5F" stroke-width="0.8" stroke-dasharray="2 3"/>
+    <line x1="824" y1="90" x2="824" y2="162" stroke="#1E3A5F" stroke-width="0.8" stroke-dasharray="2 3"/>
+    <line x1="718" y1="72" x2="718" y2="180" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.35" stroke-dasharray="2 3"/>
+
+    <!-- Layer 2 (Middle: PostgreSQL RLS & Domain) -->
+    <polygon points="718,108 824,126 718,144 612,126" fill="#0B1C2D" stroke="#34D399" stroke-width="1.2"/>
+    <polygon points="718,108 824,126 718,144 612,126" fill="#34D399" fill-opacity="0.08"/>
+    <!-- Inner RLS fence on Layer 2 -->
+    <polygon points="718,116 782,126 718,136 654,126" fill="none" stroke="#34D399" stroke-width="0.8" stroke-dasharray="3 2"/>
+
+    <!-- Layer 1 (Top: Edge / Next.js / AI) -->
+    <polygon points="718,72 824,90 718,108 612,90" fill="#0D203A" stroke="#38BDF8" stroke-width="1.3"/>
+    <polygon points="718,72 824,90 718,108 612,90" fill="#38BDF8" fill-opacity="0.1"/>
+    <!-- Node dots on top plane -->
+    <circle cx="718" cy="90" r="2.8" fill="#38BDF8"/>
+    <circle cx="676" cy="90" r="2" fill="#38BDF8" fill-opacity="0.7"/>
+    <circle cx="760" cy="90" r="2" fill="#38BDF8" fill-opacity="0.7"/>
+    <line x1="676" y1="90" x2="760" y2="90" stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.6"/>
+
+    <!-- Right-side leader callouts -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">
+      <line x1="824" y1="90" x2="840" y2="78" stroke="#38BDF8" stroke-width="0.8"/>
+      <text x="843" y="81" fill="#38BDF8">L1</text>
+
+      <line x1="824" y1="126" x2="840" y2="126" stroke="#34D399" stroke-width="0.8"/>
+      <text x="843" y="129" fill="#34D399">L2</text>
+
+      <line x1="824" y1="162" x2="840" y2="162" stroke="#F59E0B" stroke-width="0.8"/>
+      <text x="843" y="165" fill="#F59E0B">L3</text>
+    </g>
+
+    <!-- Left-side vertical dimension arrow -->
+    <line x1="590" y1="74" x2="590" y2="178" stroke="#475569" stroke-width="0.8" marker-start="url(#arrowSlate)" marker-end="url(#arrowSlate)"/>
+    <text x="584" y="129" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" text-anchor="middle" transform="rotate(-90 584 129)">STACK DEPTH</text>
+
+    <!-- CAD Title Block (Bottom Right) -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <rect x="572" y="196" width="292" height="50" fill="#081426" stroke="#1E3A5F" stroke-width="1"/>
+      <line x1="572" y1="221" x2="864" y2="221" stroke="#1E3A5F" stroke-width="0.8"/>
+      <line x1="684" y1="196" x2="684" y2="246" stroke="#1E3A5F" stroke-width="0.8"/>
+      <line x1="786" y1="196" x2="786" y2="246" stroke="#1E3A5F" stroke-width="0.8"/>
+
+      <text x="580" y="206" fill="#64748B" font-size="7.5">DWG NO.</text>
+      <text x="580" y="216" fill="#E2E8F0" font-size="9.5" font-weight="600">EXE-PROFILE-01</text>
+
+      <text x="692" y="206" fill="#64748B" font-size="7.5">HOST OS</text>
+      <text x="692" y="216" fill="#F59E0B" font-size="9.5">ENDEAVOUROS</text>
+
+      <text x="794" y="206" fill="#64748B" font-size="7.5">SCALE</text>
+      <text x="794" y="216" fill="#38BDF8" font-size="9.5">1:1 REAL</text>
+
+      <text x="580" y="231" fill="#64748B" font-size="7.5">STATUS</text>
+      <text x="580" y="241" fill="#34D399" font-size="9">OPEN TO REMOTE</text>
+
+      <text x="692" y="231" fill="#64748B" font-size="7.5">OVERLAP</text>
+      <text x="692" y="241" fill="#CBD5E1" font-size="9">US-E/C · EU</text>
+
+      <text x="794" y="231" fill="#64748B" font-size="7.5">REV</text>
+      <text x="794" y="241" fill="#E2E8F0" font-size="9">2.0</text>
+    </g>
   </g>
 </svg>

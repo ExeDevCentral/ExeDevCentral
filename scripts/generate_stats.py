@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate self-hosted GitHub Stats & Most Used Languages SVG cards (Radical theme)."""
+"""Generate self-hosted GitHub Stats & Most Used Languages SVG cards (2D Blueprint CAD theme)."""
 import html
 import json
 import math
@@ -180,36 +180,53 @@ def render_stats_svg(stats: dict) -> str:
 
     row_svg = []
     for idx, (label, val, path_d) in enumerate(rows):
-        y = 58 + idx * 25
+        y = 66 + idx * 24
         row_svg.append(
-            f'<g transform="translate(25, {y})">'
-            f'<svg x="0" y="-12" width="16" height="16" viewBox="0 0 16 16" fill="#f8d847">'
+            f'<g transform="translate(24, {y})">'
+            f'<svg x="0" y="-11" width="14" height="14" viewBox="0 0 16 16" fill="#38BDF8">'
             f'<path fill-rule="evenodd" d="{path_d}"/></svg>'
-            f'<text x="25" y="0" class="stat-label">{html.escape(label)}:</text>'
-            f'<text x="215" y="0" class="stat-val">{html.escape(val)}</text>'
+            f'<text x="22" y="0" class="stat-label">{html.escape(label)}</text>'
+            f'<text x="222" y="0" text-anchor="end" class="stat-val">{html.escape(val)}</text>'
             f'</g>'
         )
 
-    title = html.escape(f"{stats['login']}'s GitHub Stats")
-    return f"""<svg width="450" height="195" viewBox="0 0 450 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="statsTitle">
+    title = html.escape(f"TELEMETRY // {stats['login']}")
+    return f"""<svg width="450" height="200" viewBox="0 0 450 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="statsTitle">
   <title id="statsTitle">{title}</title>
+  <defs>
+    <pattern id="stGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#10223A" stroke-width="0.6"/>
+    </pattern>
+  </defs>
   <style>
-    .header {{ font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fe428e; }}
-    .stat-label {{ font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #a9fef7; }}
-    .stat-val {{ font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #a9fef7; }}
-    .rank-text {{ font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8d847; }}
-    .rank-sub {{ font: 600 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; letter-spacing: 0.6px; }}
+    .header {{ font: 600 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #38BDF8; letter-spacing: 0.6px; }}
+    .meta {{ font: 400 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }}
+    .stat-label {{ font: 400 11.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }}
+    .stat-val {{ font: 600 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #E2E8F0; }}
+    .rank-text {{ font: 700 22px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #34D399; }}
+    .rank-sub {{ font: 600 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; letter-spacing: 0.8px; }}
   </style>
-  <rect x="0.5" y="0.5" rx="10" width="449" height="194" fill="#141321" stroke="#e4e2e2" stroke-opacity="0.7"/>
-  <text x="25" y="34" class="header">{title}</text>
+  <rect x="0.5" y="0.5" rx="6" width="449" height="199" fill="#060D1A" stroke="#1E3A5F"/>
+  <rect x="1" y="1" rx="5.5" width="448" height="198" fill="url(#stGrid)"/>
+  <rect x="10" y="10" width="430" height="180" fill="none" stroke="#1E3A5F" stroke-width="0.9"/>
+  <g stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.7">
+    <path d="M 6 10 H 14 M 10 6 V 14"/>
+    <path d="M 436 10 H 444 M 440 6 V 14"/>
+    <path d="M 6 190 H 14 M 10 186 V 194"/>
+    <path d="M 436 190 H 444 M 440 186 V 194"/>
+  </g>
+  <text x="24" y="30" class="header">{title}</text>
+  <text x="426" y="30" text-anchor="end" class="meta">DWG: EXE-04A</text>
+  <line x1="24" y1="39" x2="426" y2="39" stroke="#1E3A5F" stroke-width="0.8"/>
   {''.join(row_svg)}
-  <g transform="translate(365, 108)">
-    <circle cx="0" cy="0" r="{r}" fill="none" stroke="#fe428e" stroke-opacity="0.2" stroke-width="6"/>
-    <circle cx="0" cy="0" r="{r}" fill="none" stroke="#fe428e" stroke-width="6"
-            stroke-linecap="round" stroke-dasharray="{circ:.2f}" stroke-dashoffset="{dash_offset:.2f}"
+  <g transform="translate(352, 112)">
+    <circle cx="0" cy="0" r="{r}" fill="#081326" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="0" cy="0" r="{r - 5}" fill="none" stroke="#34D399" stroke-opacity="0.18" stroke-width="5"/>
+    <circle cx="0" cy="0" r="{r - 5}" fill="none" stroke="#34D399" stroke-width="5"
+            stroke-linecap="round" stroke-dasharray="{2 * math.pi * (r - 5):.2f}" stroke-dashoffset="{2 * math.pi * (r - 5) * (1.0 - pct):.2f}"
             transform="rotate(-90)"/>
-    <text x="0" y="6" text-anchor="middle" class="rank-text">{rank}</text>
-    <text x="0" y="56" text-anchor="middle" class="rank-sub">RANK</text>
+    <text x="0" y="7" text-anchor="middle" class="rank-text">{rank}</text>
+    <text x="0" y="55" text-anchor="middle" class="rank-sub">ACTIVITY</text>
   </g>
 </svg>
 """
@@ -220,8 +237,8 @@ def render_langs_svg(stats: dict) -> str:
     sorted_langs = sorted(langs.items(), key=lambda kv: kv[1]["size"], reverse=True)[:8]
     total_size = sum(item[1]["size"] for item in sorted_langs) or 1
 
-    bar_width = 350.0
-    bar_x = 25.0
+    bar_width = 352.0
+    bar_x = 24.0
     bar_svg = []
     cur_x = bar_x
     for idx, (name, info) in enumerate(sorted_langs):
@@ -237,32 +254,46 @@ def render_langs_svg(stats: dict) -> str:
     for idx, (name, info) in enumerate(sorted_langs):
         col = idx % 2
         row = idx // 2
-        x = 25 + col * 182
-        y = 86 + row * 24
+        x = 24 + col * 182
+        y = 92 + row * 24
         pct = (info["size"] / total_size) * 100.0
         items_svg.append(
             f'<g transform="translate({x}, {y})">'
-            f'<circle cx="5" cy="-4" r="5" fill="{html.escape(info["color"])}"/>'
-            f'<text x="16" y="0" class="lang-name">{html.escape(name)} '
-            f'<tspan class="lang-pct">{pct:.2f}%</tspan></text>'
+            f'<rect x="0" y="-8" width="8" height="8" fill="{html.escape(info["color"])}"/>'
+            f'<text x="15" y="0" class="lang-name">{html.escape(name)} '
+            f'<tspan class="lang-pct">{pct:.1f}%</tspan></text>'
             f'</g>'
         )
 
-    return f"""<svg width="400" height="195" viewBox="0 0 400 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="langsTitle">
+    return f"""<svg width="400" height="200" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="langsTitle">
   <title id="langsTitle">Most Used Languages</title>
-  <style>
-    .header {{ font: 700 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fe428e; }}
-    .lang-name {{ font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; }}
-    .lang-pct {{ font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8d847; }}
-  </style>
   <defs>
+    <pattern id="lgGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#10223A" stroke-width="0.6"/>
+    </pattern>
     <clipPath id="barClip">
-      <rect x="25" y="0" width="350" height="8" rx="4"/>
+      <rect x="24" y="0" width="352" height="8" rx="2"/>
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" rx="10" width="399" height="194" fill="#141321" stroke="#e4e2e2" stroke-opacity="0.7"/>
-  <text x="25" y="34" class="header">Most Used Languages</text>
-  <g transform="translate(0, 50)" clip-path="url(#barClip)">
+  <style>
+    .header {{ font: 600 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #38BDF8; letter-spacing: 0.6px; }}
+    .meta {{ font: 400 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }}
+    .lang-name {{ font: 500 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #E2E8F0; }}
+    .lang-pct {{ font: 400 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #38BDF8; }}
+  </style>
+  <rect x="0.5" y="0.5" rx="6" width="399" height="199" fill="#060D1A" stroke="#1E3A5F"/>
+  <rect x="1" y="1" rx="5.5" width="398" height="198" fill="url(#lgGrid)"/>
+  <rect x="10" y="10" width="380" height="180" fill="none" stroke="#1E3A5F" stroke-width="0.9"/>
+  <g stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.7">
+    <path d="M 6 10 H 14 M 10 6 V 14"/>
+    <path d="M 386 10 H 394 M 390 6 V 14"/>
+    <path d="M 6 190 H 14 M 10 186 V 194"/>
+    <path d="M 386 190 H 394 M 390 186 V 194"/>
+  </g>
+  <text x="24" y="30" class="header">LANGUAGE DISTRIBUTION</text>
+  <text x="376" y="30" text-anchor="end" class="meta">DWG: EXE-04B</text>
+  <line x1="24" y1="39" x2="376" y2="39" stroke="#1E3A5F" stroke-width="0.8"/>
+  <g transform="translate(0, 54)" clip-path="url(#barClip)">
     {''.join(bar_svg)}
   </g>
   {''.join(items_svg)}

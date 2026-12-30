@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" fill="none" role="img" aria-label="Linux Workstation and Kernel Lab 2D Blueprint Schematic">
+  <defs>
+    <linearGradient id="wsBg" x1="0" y1="0" x2="900" y2="276" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060D1A"/>
+      <stop offset="100%" stop-color="#071122"/>
+    </linearGradient>
+    <pattern id="wsMinor" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#0F2037" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="wsMajor" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#wsMinor)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17304F" stroke-width="0.85"/>
+    </pattern>
+    <marker id="wsArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 4 L 0 7 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="wsArrowCyan" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 4 L 0 7 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <!-- Sheet & Grid -->
+  <rect x="0.5" y="0.5" width="899" height="275" rx="6" fill="url(#wsBg)" stroke="#1E3A5F"/>
+  <rect x="1" y="1" width="898" height="274" rx="5.5" fill="url(#wsMajor)"/>
+  <rect x="14" y="14" width="872" height="248" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Corner crosshairs -->
+  <g stroke="#F59E0B" stroke-width="0.9" stroke-opacity="0.7">
+    <path d="M 8 14 H 20 M 14 8 V 20"/>
+    <path d="M 880 14 H 892 M 886 8 V 20"/>
+    <path d="M 8 262 H 20 M 14 256 V 268"/>
+    <path d="M 880 262 H 892 M 886 256 V 268"/>
+  </g>
+
+  <!-- Header -->
+  <text x="30" y="37" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">SHEET 03 // LINUX WORKSTATION &amp; KERNEL LAB SCHEMATIC</text>
+  <text x="870" y="37" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">DWG NO: EXE-LAB-03 · ENDEAVOUROS (ARCH)</text>
+  <line x1="30" y1="47" x2="870" y2="47" stroke="#1E3A5F" stroke-width="0.9"/>
+
+  <!-- BLOCK 1: HARDWARE DIE (2D Chip Blueprint) -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="30" y="64" width="246" height="156" fill="#091527" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="30" y="64" width="246" height="22" fill="#0C1C33" stroke="#1E3A5F" stroke-width="0.8"/>
+    <text x="42" y="79" fill="#38BDF8" font-size="9" font-weight="600">01 // HARDWARE PLATFORM</text>
+
+    <!-- Stylized 2D CPU/iGPU Die Schematic -->
+    <rect x="46" y="98" width="84" height="58" fill="#071120" stroke="#F59E0B" stroke-width="1.1"/>
+    <rect x="52" y="104" width="72" height="22" fill="#171722" stroke="#F59E0B" stroke-width="0.7"/>
+    <text x="88" y="118" text-anchor="middle" fill="#FEF3C7" font-size="8.5" font-weight="600">RYZEN 5</text>
+    <rect x="52" y="130" width="72" height="20" fill="#0D2036" stroke="#38BDF8" stroke-width="0.7"/>
+    <text x="88" y="143" text-anchor="middle" fill="#38BDF8" font-size="8">RADEON 740M</text>
+    <!-- Chip pins -->
+    <g stroke="#475569" stroke-width="1">
+      <line x1="58" y1="93" x2="58" y2="98"/><line x1="72" y1="93" x2="72" y2="98"/>
+      <line x1="88" y1="93" x2="88" y2="98"/><line x1="104" y1="93" x2="104" y2="98"/><line x1="118" y1="93" x2="118" y2="98"/>
+      <line x1="58" y1="156" x2="58" y2="161"/><line x1="72" y1="156" x2="72" y2="161"/>
+      <line x1="88" y1="156" x2="88" y2="161"/><line x1="104" y1="156" x2="104" y2="161"/><line x1="118" y1="156" x2="118" y2="161"/>
+    </g>
+
+    <!-- Specs beside chip -->
+    <text x="142" y="109" fill="#E2E8F0" font-size="9.5" font-weight="600">AMD 8500G</text>
+    <text x="142" y="124" fill="#94A3B8" font-size="8.5">Mesa RADV</text>
+    <text x="142" y="139" fill="#94A3B8" font-size="8.5">KDE Plasma 6</text>
+    <text x="142" y="154" fill="#94A3B8" font-size="8.5">Wayland · Zsh</text>
+
+    <!-- Bottom bar inside Block 1 -->
+    <line x1="42" y1="172" x2="264" y2="172" stroke="#1E3A5F" stroke-width="0.8"/>
+    <text x="42" y="189" fill="#38BDF8" font-size="8.5">UPSTREAM TRIAGE</text>
+    <text x="42" y="205" fill="#CBD5E1" font-size="9">Mesa RADV #16959 repro</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="276" y1="142" x2="306" y2="142" stroke="#F59E0B" stroke-width="1.2" marker-end="url(#wsArrow)"/>
+
+  <!-- BLOCK 2: BOOT & KERNEL PIPELINE -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="308" y="64" width="276" height="156" fill="#091527" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="308" y="64" width="276" height="22" fill="#0C1C33" stroke="#1E3A5F" stroke-width="0.8"/>
+    <text x="320" y="79" fill="#F59E0B" font-size="9" font-weight="600">02 // BOOT &amp; KERNEL PIPELINE</text>
+
+    <!-- 3 vertical pipeline stages -->
+    <rect x="322" y="96" width="248" height="28" fill="#0D1E34" stroke="#254A73" stroke-width="0.85"/>
+    <text x="332" y="114" fill="#E2E8F0" font-size="9.5">systemd-boot + dracut Dual UKI</text>
+
+    <line x1="446" y1="124" x2="446" y2="136" stroke="#F59E0B" stroke-width="1" marker-end="url(#wsArrow)"/>
+
+    <rect x="322" y="138" width="248" height="28" fill="#171722" stroke="#92400E" stroke-width="0.85"/>
+    <text x="332" y="156" fill="#FEF3C7" font-size="9.5">Kernel 7.x + LTS (root=UUID guard)</text>
+
+    <line x1="446" y1="166" x2="446" y2="178" stroke="#F59E0B" stroke-width="1" marker-end="url(#wsArrow)"/>
+
+    <rect x="322" y="180" width="248" height="28" fill="#0D1E34" stroke="#254A73" stroke-width="0.85"/>
+    <text x="332" y="198" fill="#38BDF8" font-size="9.5">sched_ext (scx_lavd) · ntsync · ZRAM</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="584" y1="142" x2="614" y2="142" stroke="#38BDF8" stroke-width="1.2" marker-end="url(#wsArrowCyan)"/>
+
+  <!-- BLOCK 3: 8-LAYER HARDENING & NETWORK -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="616" y="64" width="254" height="156" fill="#071923" stroke="#34D399" stroke-width="1" stroke-dasharray="4 3"/>
+    <rect x="616" y="64" width="254" height="22" fill="#0A222E" stroke="#10B981" stroke-width="0.8"/>
+    <text x="628" y="79" fill="#34D399" font-size="9" font-weight="600">03 // HARDENING &amp; NETWORK</text>
+
+    <g font-size="9.5" fill="#E2E8F0">
+      <circle cx="632" cy="106" r="2.5" fill="#34D399"/>
+      <text x="642" y="109">AppArmor MAC Profiles</text>
+
+      <circle cx="632" cy="128" r="2.5" fill="#34D399"/>
+      <text x="642" y="131">firewalld Default DROP</text>
+
+      <circle cx="632" cy="150" r="2.5" fill="#38BDF8"/>
+      <text x="642" y="153">DNS-over-TLS + TCP BBR</text>
+
+      <circle cx="632" cy="172" r="2.5" fill="#38BDF8"/>
+      <text x="642" y="175">ananicy-cpp + PipeWire</text>
+
+      <circle cx="632" cy="194" r="2.5" fill="#F59E0B"/>
+      <text x="642" y="197">8-Layer TITAN Suite</text>
+    </g>
+  </g>
+
+  <!-- Bottom Reference Bar -->
+  <line x1="30" y1="234" x2="870" y2="234" stroke="#1E3A5F" stroke-width="0.8"/>
+  <text x="30" y="250" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">SOURCE: github.com/ExeDevCentral/linux-escritorio-bitacora</text>
+  <text x="870" y="250" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">VERIFIED DAILY-DRIVER CONFIG · REV 2.0</text>
+</svg>

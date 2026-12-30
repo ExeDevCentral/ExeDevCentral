@@ -1,55 +1,169 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" fill="none">
-  <rect x="0.5" y="0.5" width="899" height="235" rx="14" fill="#0B0F19" stroke="#1E293B"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="432" viewBox="0 0 900 432" fill="none" role="img" aria-label="System Architecture 2D Blueprint — End-to-End Engineering Layers">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="900" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060D1A"/>
+      <stop offset="100%" stop-color="#071224"/>
+    </linearGradient>
+    <pattern id="archMinor" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#0F2037" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="archMajor" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#archMinor)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17304F" stroke-width="0.85"/>
+    </pattern>
+    <marker id="flowCyan" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 4 L 0 7 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="flowGreen" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 4 L 0 7 z" fill="#34D399"/>
+    </marker>
+    <marker id="flowAmber" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 8 4 L 0 7 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
 
-  <!-- Card 1: Product & Frontend -->
-  <rect x="20" y="20" width="204" height="196" rx="10" fill="#111827" stroke="#1F2937"/>
-  <rect x="20" y="20" width="204" height="3" rx="1.5" fill="#818CF8"/>
-  <text x="36" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">Product &amp; Frontend</text>
-  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
-    <text x="36" y="76">· Next.js 16 (App Router)</text>
-    <text x="36" y="98">· React 19 / TypeScript</text>
-    <text x="36" y="120">· Tailwind CSS / Motion</text>
-    <text x="36" y="142">· TanStack Query &amp; Table</text>
-    <text x="36" y="164">· i18n · Three.js / WebGL</text>
-    <text x="36" y="186">· Playwright + axe-core</text>
+  <!-- Sheet & Grid -->
+  <rect x="0.5" y="0.5" width="899" height="431" rx="6" fill="url(#archBg)" stroke="#1E3A5F"/>
+  <rect x="1" y="1" width="898" height="430" rx="5.5" fill="url(#archMajor)"/>
+  <rect x="14" y="14" width="872" height="404" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Corner crosshairs -->
+  <g stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.7">
+    <path d="M 8 14 H 20 M 14 8 V 20"/>
+    <path d="M 880 14 H 892 M 886 8 V 20"/>
+    <path d="M 8 418 H 20 M 14 412 V 424"/>
+    <path d="M 880 418 H 892 M 886 412 V 424"/>
   </g>
 
-  <!-- Card 2: Backend, Data & AppSec -->
-  <rect x="238" y="20" width="204" height="196" rx="10" fill="#111827" stroke="#1F2937"/>
-  <rect x="238" y="20" width="204" height="3" rx="1.5" fill="#34D399"/>
-  <text x="254" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">Backend &amp; AppSec</text>
-  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
-    <text x="254" y="76">· PostgreSQL / Supabase</text>
-    <text x="254" y="98">· Multi-Tenant RLS / RPC</text>
-    <text x="254" y="120">· Auth SSR / PKCE / RBAC</text>
-    <text x="254" y="142">· Svix / PayPal Webhooks</text>
-    <text x="254" y="164">· Audit Logs / Rate Limit</text>
-    <text x="254" y="186">· BigInt Monetary Domain</text>
+  <!-- Header Strip -->
+  <text x="30" y="37" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">SHEET 02 // SYSTEM ARCHITECTURE &amp; ENGINEERING BOUNDARIES</text>
+  <text x="870" y="37" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">DWG NO: EXE-ARCH-02 · ORTHOGRAPHIC 2D</text>
+  <line x1="30" y1="47" x2="870" y2="47" stroke="#1E3A5F" stroke-width="0.9"/>
+
+  <!-- ==================== LAYER 01: CLIENT & EDGE ==================== -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="30" y="60" width="796" height="66" fill="#091629" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="30" y="60" width="4" height="66" fill="#38BDF8"/>
+    <text x="44" y="77" fill="#38BDF8" font-size="9.5" font-weight="600" letter-spacing="0.6">L1 · CLIENT, EDGE &amp; INTERACTIVE INTERFACES</text>
+
+    <!-- 4 concrete modules -->
+    <rect x="44" y="86" width="182" height="30" fill="#0C1E36" stroke="#254A73" stroke-width="0.9"/>
+    <text x="135" y="105" text-anchor="middle" fill="#E2E8F0" font-size="10">Next.js 16 · App Router</text>
+
+    <rect x="238" y="86" width="182" height="30" fill="#0C1E36" stroke="#254A73" stroke-width="0.9"/>
+    <text x="329" y="105" text-anchor="middle" fill="#E2E8F0" font-size="10">React 19 · TypeScript</text>
+
+    <rect x="432" y="86" width="182" height="30" fill="#0C1E36" stroke="#254A73" stroke-width="0.9"/>
+    <text x="523" y="105" text-anchor="middle" fill="#E2E8F0" font-size="10">Tailwind · TanStack</text>
+
+    <rect x="626" y="86" width="186" height="30" fill="#0C1E36" stroke="#254A73" stroke-width="0.9"/>
+    <text x="719" y="105" text-anchor="middle" fill="#E2E8F0" font-size="10">WebGL/3D · WASM OCR</text>
   </g>
 
-  <!-- Card 3: AI-Native & Quality -->
-  <rect x="456" y="20" width="204" height="196" rx="10" fill="#111827" stroke="#1F2937"/>
-  <rect x="456" y="20" width="204" height="3" rx="1.5" fill="#38BDF8"/>
-  <text x="472" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">AI-Native &amp; Quality</text>
-  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
-    <text x="472" y="76">· Vercel AI SDK (Stream)</text>
-    <text x="472" y="98">· Agent Guardrails &amp; CI</text>
-    <text x="472" y="120">· Automated Agent Evals</text>
-    <text x="472" y="142">· Python / C++ Pipelines</text>
-    <text x="472" y="164">· Vitest / TDD Invariants</text>
-    <text x="472" y="186">· Sentry &amp; PostHog</text>
+  <!-- Vertical connectors L1 -> L2 -->
+  <g stroke="#38BDF8" stroke-width="1.1">
+    <line x1="135" y1="126" x2="135" y2="147" marker-end="url(#flowCyan)"/>
+    <line x1="329" y1="126" x2="329" y2="147" marker-end="url(#flowCyan)"/>
+    <line x1="523" y1="126" x2="523" y2="147" marker-end="url(#flowCyan)"/>
+    <line x1="719" y1="126" x2="719" y2="147" marker-end="url(#flowCyan)"/>
+  </g>
+  <text x="142" y="140" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">SSR / RSC</text>
+  <text x="336" y="140" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">PKCE Session</text>
+  <text x="530" y="140" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">SSE / Stream</text>
+  <text x="726" y="140" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">Signed Hooks</text>
+
+  <!-- ==================== LAYER 02: DOMAIN, AUTH & AI ==================== -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="30" y="149" width="796" height="66" fill="#091629" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="30" y="149" width="4" height="66" fill="#818CF8"/>
+    <text x="44" y="166" fill="#818CF8" font-size="9.5" font-weight="600" letter-spacing="0.6">L2 · APPLICATION DOMAIN, APPSEC &amp; AI WORKFLOWS</text>
+
+    <rect x="44" y="175" width="182" height="30" fill="#0E1B33" stroke="#3730A3" stroke-width="0.9"/>
+    <text x="135" y="194" text-anchor="middle" fill="#E2E8F0" font-size="10">Auth SSR · PKCE · RBAC</text>
+
+    <rect x="238" y="175" width="182" height="30" fill="#0E1B33" stroke="#3730A3" stroke-width="0.9"/>
+    <text x="329" y="194" text-anchor="middle" fill="#E2E8F0" font-size="10">Pure Domain · BigInt ¢</text>
+
+    <rect x="432" y="175" width="182" height="30" fill="#0E1B33" stroke="#3730A3" stroke-width="0.9"/>
+    <text x="523" y="194" text-anchor="middle" fill="#E2E8F0" font-size="10">Vercel AI SDK · Evals</text>
+
+    <rect x="626" y="175" width="186" height="30" fill="#0E1B33" stroke="#3730A3" stroke-width="0.9"/>
+    <text x="719" y="194" text-anchor="middle" fill="#E2E8F0" font-size="10">PayPal / Svix HMAC</text>
   </g>
 
-  <!-- Card 4: Linux & Systems -->
-  <rect x="674" y="20" width="206" height="196" rx="10" fill="#111827" stroke="#1F2937"/>
-  <rect x="674" y="20" width="206" height="3" rx="1.5" fill="#F59E0B"/>
-  <text x="690" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600">Linux &amp; Systems</text>
-  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8">
-    <text x="690" y="76">· EndeavourOS (Arch)</text>
-    <text x="690" y="98">· Kernel 7.x + scx_lavd</text>
-    <text x="690" y="120">· systemd-boot + dracut</text>
-    <text x="690" y="142">· AppArmor / firewalld</text>
-    <text x="690" y="164">· TCP BBR / DoT / PipeWire</text>
-    <text x="690" y="186">· Mesa RADV Bug Triage</text>
+  <!-- Vertical connectors L2 -> L3 (Database Boundary) -->
+  <g stroke="#34D399" stroke-width="1.1">
+    <line x1="135" y1="215" x2="135" y2="236" marker-end="url(#flowGreen)"/>
+    <line x1="329" y1="215" x2="329" y2="236" marker-end="url(#flowGreen)"/>
+    <line x1="523" y1="215" x2="523" y2="236" marker-end="url(#flowGreen)"/>
+    <line x1="719" y1="215" x2="719" y2="236" marker-end="url(#flowGreen)"/>
+  </g>
+  <text x="142" y="229" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">JWT Tenant Claim</text>
+  <text x="336" y="229" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">SQL RPC / ACID</text>
+  <text x="530" y="229" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">Rate-Limited</text>
+  <text x="726" y="229" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">Idempotent Seq</text>
+
+  <!-- ==================== LAYER 03: DATA & INVARIANTS (RLS FENCE) ==================== -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="30" y="238" width="796" height="66" fill="#071923" stroke="#34D399" stroke-width="1" stroke-dasharray="5 3"/>
+    <rect x="30" y="238" width="4" height="66" fill="#34D399"/>
+    <text x="44" y="255" fill="#34D399" font-size="9.5" font-weight="600" letter-spacing="0.6">L3 · POSTGRESQL / SUPABASE — DATABASE-ENFORCED INVARIANTS</text>
+
+    <rect x="44" y="264" width="182" height="30" fill="#0A222E" stroke="#10B981" stroke-width="0.9"/>
+    <text x="135" y="283" text-anchor="middle" fill="#ECFDF5" font-size="10">Row Level Security (RLS)</text>
+
+    <rect x="238" y="264" width="182" height="30" fill="#0A222E" stroke="#10B981" stroke-width="0.9"/>
+    <text x="329" y="283" text-anchor="middle" fill="#ECFDF5" font-size="10">EXCLUDE USING gist</text>
+
+    <rect x="432" y="264" width="182" height="30" fill="#0A222E" stroke="#10B981" stroke-width="0.9"/>
+    <text x="523" y="283" text-anchor="middle" fill="#ECFDF5" font-size="10">SQLite WAL · Triggers</text>
+
+    <rect x="626" y="264" width="186" height="30" fill="#0A222E" stroke="#10B981" stroke-width="0.9"/>
+    <text x="719" y="283" text-anchor="middle" fill="#ECFDF5" font-size="10">Admin Audit Trails</text>
+  </g>
+
+  <!-- ==================== LAYER 04: SPLIT VERIFICATION + SYSTEMS ==================== -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <!-- Left block: Quality Gates & Observability -->
+    <rect x="30" y="318" width="388" height="62" fill="#091629" stroke="#1E3A5F" stroke-width="1"/>
+    <rect x="30" y="318" width="4" height="62" fill="#38BDF8"/>
+    <text x="44" y="335" fill="#38BDF8" font-size="9" font-weight="600" letter-spacing="0.5">L4A · AUTOMATED QUALITY GATES &amp; TELEMETRY</text>
+    <text x="44" y="354" fill="#CBD5E1" font-size="9.5">Vitest Domain Tests · Playwright + axe-core E2E</text>
+    <text x="44" y="369" fill="#94A3B8" font-size="9.5">audit:imports · Secret Scans · Sentry · PostHog</text>
+
+    <!-- Right block: Linux, Networking & Low-Level -->
+    <rect x="432" y="318" width="394" height="62" fill="#14131B" stroke="#92400E" stroke-width="1"/>
+    <rect x="432" y="318" width="4" height="62" fill="#F59E0B"/>
+    <text x="446" y="335" fill="#F59E0B" font-size="9" font-weight="600" letter-spacing="0.5">L4B · LINUX SYSTEMS, NETWORKING &amp; LOW-LEVEL</text>
+    <text x="446" y="354" fill="#FEF3C7" font-size="9.5">Arch/EndeavourOS · Kernel 7.x · scx_lavd · AppArmor</text>
+    <text x="446" y="369" fill="#CBD5E1" font-size="9.5">C (AirForge Wi-Fi AP) · Python/C++ · ESP32 / IoT</text>
+  </g>
+
+  <!-- Right-side Vertical Elevation Axis -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#64748B">
+    <line x1="846" y1="60" x2="846" y2="380" stroke="#1E3A5F" stroke-width="1"/>
+    <line x1="840" y1="93" x2="852" y2="93" stroke="#38BDF8"/>
+    <text x="856" y="96" fill="#38BDF8">L1</text>
+    <line x1="840" y1="182" x2="852" y2="182" stroke="#818CF8"/>
+    <text x="856" y="185" fill="#818CF8">L2</text>
+    <line x1="840" y1="271" x2="852" y2="271" stroke="#34D399"/>
+    <text x="856" y="274" fill="#34D399">L3</text>
+    <line x1="840" y1="349" x2="852" y2="349" stroke="#F59E0B"/>
+    <text x="856" y="352" fill="#F59E0B">L4</text>
+  </g>
+
+  <!-- Footer Legend Strip -->
+  <line x1="30" y1="392" x2="870" y2="392" stroke="#1E3A5F" stroke-width="0.8"/>
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#64748B">
+    <line x1="30" y1="406" x2="54" y2="406" stroke="#38BDF8" stroke-width="1.2" marker-end="url(#flowCyan)"/>
+    <text x="62" y="409">Request / Stream Path</text>
+
+    <line x1="210" y1="406" x2="236" y2="406" stroke="#34D399" stroke-width="1.2" stroke-dasharray="4 2"/>
+    <text x="244" y="409">DB-Enforced RLS / Constraint Boundary</text>
+
+    <rect x="492" y="401" width="10" height="10" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B"/>
+    <text x="508" y="409">OS / Kernel / C Systems</text>
+
+    <text x="870" y="409" text-anchor="end" fill="#475569">UNIT: PRODUCTION SYSTEMS · REV 2.0</text>
   </g>
 </svg>
