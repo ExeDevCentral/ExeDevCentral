@@ -180,53 +180,44 @@ def render_stats_svg(stats: dict) -> str:
 
     row_svg = []
     for idx, (label, val, path_d) in enumerate(rows):
-        y = 66 + idx * 24
+        y = 70 + idx * 25
         row_svg.append(
-            f'<g transform="translate(24, {y})">'
-            f'<svg x="0" y="-11" width="14" height="14" viewBox="0 0 16 16" fill="#38BDF8">'
+            f'<g transform="translate(26, {y})">'
+            f'<svg x="0" y="-12" width="15" height="15" viewBox="0 0 16 16" fill="#38BDF8">'
             f'<path fill-rule="evenodd" d="{path_d}"/></svg>'
-            f'<text x="22" y="0" class="stat-label">{html.escape(label)}</text>'
-            f'<text x="222" y="0" text-anchor="end" class="stat-val">{html.escape(val)}</text>'
+            f'<text x="24" y="0" class="stat-label">{html.escape(label)}</text>'
+            f'<text x="234" y="0" text-anchor="end" class="stat-val">{html.escape(val)}</text>'
             f'</g>'
         )
 
-    title = html.escape(f"TELEMETRY // {stats['login']}")
+    title = html.escape(f"GitHub Stats · {stats['login']}")
     return f"""<svg width="450" height="200" viewBox="0 0 450 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="statsTitle">
   <title id="statsTitle">{title}</title>
-  <defs>
-    <pattern id="stGrid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#10223A" stroke-width="0.6"/>
-    </pattern>
-  </defs>
   <style>
-    .header {{ font: 600 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #38BDF8; letter-spacing: 0.6px; }}
-    .meta {{ font: 400 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }}
-    .stat-label {{ font: 400 11.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }}
-    .stat-val {{ font: 600 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #E2E8F0; }}
-    .rank-text {{ font: 700 22px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #34D399; }}
-    .rank-sub {{ font: 600 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; letter-spacing: 0.8px; }}
+    .header {{ font: 700 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #F8FAFC; }}
+    .stat-label {{ font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #CBD5E1; }}
+    .stat-val {{ font: 700 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F8FAFC; }}
+    .rank-text {{ font: 700 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #34D399; }}
+    .rank-sub {{ font: 600 9.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; letter-spacing: 0.8px; }}
   </style>
-  <rect x="0.5" y="0.5" rx="6" width="449" height="199" fill="#060D1A" stroke="#1E3A5F"/>
-  <rect x="1" y="1" rx="5.5" width="448" height="198" fill="url(#stGrid)"/>
-  <rect x="10" y="10" width="430" height="180" fill="none" stroke="#1E3A5F" stroke-width="0.9"/>
-  <g stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.7">
-    <path d="M 6 10 H 14 M 10 6 V 14"/>
-    <path d="M 436 10 H 444 M 440 6 V 14"/>
-    <path d="M 6 190 H 14 M 10 186 V 194"/>
-    <path d="M 436 190 H 444 M 440 186 V 194"/>
+  <rect x="0.5" y="0.5" rx="10" width="449" height="199" fill="#0A101D" stroke="#1E293B"/>
+  <g stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.5">
+    <path d="M 12 22 V 12 H 22"/>
+    <path d="M 428 12 H 438 V 22"/>
+    <path d="M 12 178 V 188 H 22"/>
+    <path d="M 428 188 H 438 V 178"/>
   </g>
-  <text x="24" y="30" class="header">{title}</text>
-  <text x="426" y="30" text-anchor="end" class="meta">DWG: EXE-04A</text>
-  <line x1="24" y1="39" x2="426" y2="39" stroke="#1E3A5F" stroke-width="0.8"/>
+  <text x="26" y="34" class="header">{title}</text>
+  <line x1="26" y1="45" x2="424" y2="45" stroke="#1E293B" stroke-width="1"/>
   {''.join(row_svg)}
-  <g transform="translate(352, 112)">
-    <circle cx="0" cy="0" r="{r}" fill="#081326" stroke="#1E3A5F" stroke-width="1"/>
+  <g transform="translate(358, 114)">
+    <circle cx="0" cy="0" r="{r}" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
     <circle cx="0" cy="0" r="{r - 5}" fill="none" stroke="#34D399" stroke-opacity="0.18" stroke-width="5"/>
     <circle cx="0" cy="0" r="{r - 5}" fill="none" stroke="#34D399" stroke-width="5"
             stroke-linecap="round" stroke-dasharray="{2 * math.pi * (r - 5):.2f}" stroke-dashoffset="{2 * math.pi * (r - 5) * (1.0 - pct):.2f}"
             transform="rotate(-90)"/>
     <text x="0" y="7" text-anchor="middle" class="rank-text">{rank}</text>
-    <text x="0" y="55" text-anchor="middle" class="rank-sub">ACTIVITY</text>
+    <text x="0" y="56" text-anchor="middle" class="rank-sub">ACTIVITY</text>
   </g>
 </svg>
 """
@@ -237,8 +228,8 @@ def render_langs_svg(stats: dict) -> str:
     sorted_langs = sorted(langs.items(), key=lambda kv: kv[1]["size"], reverse=True)[:8]
     total_size = sum(item[1]["size"] for item in sorted_langs) or 1
 
-    bar_width = 352.0
-    bar_x = 24.0
+    bar_width = 348.0
+    bar_x = 26.0
     bar_svg = []
     cur_x = bar_x
     for idx, (name, info) in enumerate(sorted_langs):
@@ -254,12 +245,12 @@ def render_langs_svg(stats: dict) -> str:
     for idx, (name, info) in enumerate(sorted_langs):
         col = idx % 2
         row = idx // 2
-        x = 24 + col * 182
-        y = 92 + row * 24
+        x = 26 + col * 180
+        y = 96 + row * 25
         pct = (info["size"] / total_size) * 100.0
         items_svg.append(
             f'<g transform="translate({x}, {y})">'
-            f'<rect x="0" y="-8" width="8" height="8" fill="{html.escape(info["color"])}"/>'
+            f'<circle cx="4" cy="-4" r="4.5" fill="{html.escape(info["color"])}"/>'
             f'<text x="15" y="0" class="lang-name">{html.escape(name)} '
             f'<tspan class="lang-pct">{pct:.1f}%</tspan></text>'
             f'</g>'
@@ -268,32 +259,25 @@ def render_langs_svg(stats: dict) -> str:
     return f"""<svg width="400" height="200" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="langsTitle">
   <title id="langsTitle">Most Used Languages</title>
   <defs>
-    <pattern id="lgGrid" width="16" height="16" patternUnits="userSpaceOnUse">
-      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#10223A" stroke-width="0.6"/>
-    </pattern>
     <clipPath id="barClip">
-      <rect x="24" y="0" width="352" height="8" rx="2"/>
+      <rect x="26" y="0" width="348" height="8" rx="4"/>
     </clipPath>
   </defs>
   <style>
-    .header {{ font: 600 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #38BDF8; letter-spacing: 0.6px; }}
-    .meta {{ font: 400 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }}
-    .lang-name {{ font: 500 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #E2E8F0; }}
-    .lang-pct {{ font: 400 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #38BDF8; }}
+    .header {{ font: 700 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #F8FAFC; }}
+    .lang-name {{ font: 500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #E2E8F0; }}
+    .lang-pct {{ font: 500 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }}
   </style>
-  <rect x="0.5" y="0.5" rx="6" width="399" height="199" fill="#060D1A" stroke="#1E3A5F"/>
-  <rect x="1" y="1" rx="5.5" width="398" height="198" fill="url(#lgGrid)"/>
-  <rect x="10" y="10" width="380" height="180" fill="none" stroke="#1E3A5F" stroke-width="0.9"/>
-  <g stroke="#38BDF8" stroke-width="0.8" stroke-opacity="0.7">
-    <path d="M 6 10 H 14 M 10 6 V 14"/>
-    <path d="M 386 10 H 394 M 390 6 V 14"/>
-    <path d="M 6 190 H 14 M 10 186 V 194"/>
-    <path d="M 386 190 H 394 M 390 186 V 194"/>
+  <rect x="0.5" y="0.5" rx="10" width="399" height="199" fill="#0A101D" stroke="#1E293B"/>
+  <g stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.5">
+    <path d="M 12 22 V 12 H 22"/>
+    <path d="M 378 12 H 388 V 22"/>
+    <path d="M 12 178 V 188 H 22"/>
+    <path d="M 378 188 H 388 V 178"/>
   </g>
-  <text x="24" y="30" class="header">LANGUAGE DISTRIBUTION</text>
-  <text x="376" y="30" text-anchor="end" class="meta">DWG: EXE-04B</text>
-  <line x1="24" y1="39" x2="376" y2="39" stroke="#1E3A5F" stroke-width="0.8"/>
-  <g transform="translate(0, 54)" clip-path="url(#barClip)">
+  <text x="26" y="34" class="header">Most Used Languages</text>
+  <line x1="26" y1="45" x2="374" y2="45" stroke="#1E293B" stroke-width="1"/>
+  <g transform="translate(0, 58)" clip-path="url(#barClip)">
     {''.join(bar_svg)}
   </g>
   {''.join(items_svg)}
