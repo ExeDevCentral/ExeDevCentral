@@ -13,12 +13,11 @@
 
 ### About
 
-I build **multi-tenant B2B web applications**, **AI-assisted workflows**, and **hardened Linux systems** — focusing on clear architectural boundaries, database-enforced invariants, and automated verification.
+I design and ship **multi-tenant B2B products and systems**, from PostgreSQL data boundaries and secure integrations to polished, accessible interfaces.
 
-- **Multi-Tenant SaaS & Data Integrity:** Production apps on **Next.js 16, React 19, TypeScript, and PostgreSQL (Supabase)** using Row Level Security (RLS), RPCs, `EXCLUDE USING gist` constraints, integer-cent billing, and HMAC-verified webhooks (PayPal / Svix).
-- **AI Workflows & Quality Gates:** Streaming LLM integrations (**Vercel AI SDK**) paired with automated import-boundary checks, **Vitest** domain invariants, and **Playwright + axe-core** E2E verification.
-- **Security by Default:** SSR/PKCE auth flows, strict RBAC, rate limiting, audit trails, and CCNA-level networking fundamentals.
-- **Linux & Low-Level Engineering:** Daily-driver **EndeavourOS (Arch Linux)** workstation tuned down to `systemd-boot` + `dracut` dual UKI, `sched_ext` (`scx_lavd`), AppArmor/firewalld hardening, plus **C** networking tools and upstream **Mesa RADV** bug triage.
+- **Product engineering:** Next.js, React, TypeScript, PostgreSQL, Supabase, and AI-assisted workflows.
+- **Reliability and security:** RLS, database-enforced business rules, verified webhooks, automated tests, and accessibility checks.
+- **Systems work:** Linux, networking, and C utilities, documented through public engineering projects.
 
 ---
 
@@ -32,16 +31,14 @@ I build **multi-tenant B2B web applications**, **AI-assisted workflows**, and **
 
 ### Selected Public Work
 
-| Project | Links | Domain | Real Implementation Highlights |
-| :--- | :--- | :--- | :--- |
-| **ExePaginasWeb** | [Code](https://github.com/ExeDevCentral/ExePaginasweb) · [Live](https://exepaginasweb.com) | Multi-Tenant B2B SaaS | Next.js 16, TypeScript, PostgreSQL RLS (20+ migrations), SLA ticketing via RPC, PayPal/Svix HMAC webhooks, Vercel AI SDK, Vitest + Playwright + axe-core. |
-| **linux-escritorio-bitacora** | [Code](https://github.com/ExeDevCentral/linux-escritorio-bitacora) | Linux Systems Engineering | Public engineering logbook on **EndeavourOS (Arch)**: Kernel 7.x + LTS dual UKI (`dracut`), `scx_lavd`, 8-layer TITAN hardening, `TCP BBR` + DoT, and Mesa RADV `#16959` triage. |
-| **AirForge** | [Code](https://github.com/ExeDevCentral/AirForge) | Linux Networking (C) | Low-level **C** utility turning a Linux PC or USB adapter into a Wi-Fi AP/gateway with automated driver patching, terminal QR HUD, and live traffic analytics. |
-| **portalNoticias** | [Code](https://github.com/ExeDevCentral/portalNoticias) | Real-Time Publishing | News ingestion & publishing engine built with **Next.js SSR**, **SQLite WAL**, Server-Sent Events (SSE), and automated test coverage. |
-| **RatioPrima** | [Code](https://github.com/ExeDevCentral/RatioPrima) | Interactive 3D / Math | Interactive 3D mathematics and formal reasoning platform built with **TypeScript** and **WebGL** (Level 0 to Pre-Engineering). |
-| **sportmanager-playhub** | [Code](https://github.com/ExeDevCentral/sportmanager-playhub) · [Live](https://sportmanager-playhub.vercel.app) | Scheduling & Booking | PostgreSQL `EXCLUDE USING gist` anti double-booking constraints + custom 3-theme 60-30-10 sports dashboard (Pistacho, Wimbledon, Megathlon). |
-| **Bilex** | [Code](https://github.com/ExeDevCentral/Bilex) · [Live](https://bilex-tau.vercel.app) | Local OCR & PDF | Browser-native **WebAssembly Tesseract OCR** pipeline with client-side language detection and synchronized bilingual viewport. |
-| **OwlEyeEngine** | [Code](https://github.com/ExeDevCentral/OwlEyeEngine) · [Live](https://owl-eye-engine.vercel.app) | Defensive Telemetry | System monitoring and batch automation engine in **Python / C++** with AI-assisted classification and network telemetry. |
+| Project | Links | Focus |
+| :--- | :--- | :--- |
+| **ExePaginasWeb** | [Code](https://github.com/ExeDevCentral/ExePaginasweb) · [Live](https://exepaginasweb.com) | Multi-tenant B2B SaaS, PostgreSQL RLS, billing, and verified integrations. |
+| **SportManager PlayHub** | [Code](https://github.com/ExeDevCentral/sportmanager-playhub) · [Live](https://sportmanager-playhub.vercel.app) | Scheduling and booking with database-level double-booking prevention. |
+| **AirForge** | [Code](https://github.com/ExeDevCentral/AirForge) | Linux networking utility written in C. |
+| **portalNoticias** | [Code](https://github.com/ExeDevCentral/portalNoticias) | News publishing with SSR, SQLite WAL, and server-sent events. |
+| **Interactive CV** | [Open](https://cv-xi-swart.vercel.app) | Interactive overview of my experience and work. |
+| **Linux Desktop Logbook** | [Code](https://github.com/ExeDevCentral/linux-escritorio-bitacora) | Linux workstation, kernel configuration, and troubleshooting notes. |
 
 ---
 
@@ -49,8 +46,8 @@ I build **multi-tenant B2B web applications**, **AI-assisted workflows**, and **
 
 - **Enforce invariants at the lowest reliable layer:** Tenant isolation lives in PostgreSQL **RLS**, double-booking prevention lives in **`EXCLUDE USING gist`**, and money uses **integer/BigInt cents** — never floats.
 - **Keep domain logic pure and testable:** Business rules stay decoupled from UI frameworks and database drivers, checked by fast unit/E2E feedback loops.
-- **Ship with observability and accessibility:** Production apps run with **Sentry**, **PostHog**, strict TypeScript, and **axe-core** gates.
-- **Debug all the way down:** Comfortable inspecting `dmesg`/`journalctl`, packet captures, and filing reproducible upstream bug reports.
+- **Ship with observability and accessibility:** Use strict TypeScript, telemetry, and accessibility checks as part of delivery.
+- **Debug from app to system:** Trace issues through logs, network behavior, and reproducible reports.
 
 ---
 
